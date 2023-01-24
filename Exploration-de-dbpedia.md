@@ -50,7 +50,7 @@ Pour construire ma base de donnée il faut en premier lieu que je définisse une
     }
     ORDER BY ?intAn
 
-Avec ce code j'arrive à une population de 104 personnes. Bien que ce soit une chiffre satisfaisant dans le cadre de ce cours, il me parait faible quand je le compare à la liste des mathématicien disponible sur wikipedia. Néanmoins puisque cette liste est à l'état de projet, je ne parviens pas à la trouver sur dbpedia. Néanmoins, le code qui suit est ce que j'aurais fait afin d'ajouter la liste de wikipedia dans ma base de donnée. Pour l'exercice, je nomerai cette liste : liste_des_mathématiciens
+Avec ce code j'arrive à une population de 105 personnes. Bien que ce soit une chiffre satisfaisant dans le cadre de ce cours, il me parait faible quand je le compare à la liste des mathématicien disponible sur wikipedia. Néanmoins puisque cette liste est à l'état de projet, je ne parviens pas à la trouver sur dbpedia. Néanmoins, le code qui suit est ce que j'aurais fait afin d'ajouter la liste de wikipedia dans ma base de donnée. Pour l'exercice, je nomerai cette liste : liste_des_mathématiciens
 
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     PREFIX dbr: <http://dbpedia.org/resource/>
