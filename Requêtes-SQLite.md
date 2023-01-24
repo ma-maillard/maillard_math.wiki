@@ -17,3 +17,4 @@ WHERE date >= 1700-01-01 and date < 1800-01-01
 ORDER BY date`
 
 Avec cette requête je souhaitais comprendre mieux comment marchent les requêtes SQLite en utilisant plusieurs classes et en ajoutant des conditions. Ici elle renvoie les mathématiciens nés dans les années 1700 à 1799
+
