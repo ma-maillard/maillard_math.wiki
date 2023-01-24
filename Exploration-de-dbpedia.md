@@ -56,8 +56,6 @@ Avec ce code j'arrive à une population de 105 personnes. Bien que ce soit une c
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbo: <http://dbpedia.org/ontology/>
     PREFIX dbp: <http://dbpedia.org/property/>
-    SELECT (COUNT(*) as ?eff)
-    where{
     SELECT DISTINCT ?sujet ?intAn
     WHERE {
     {
@@ -81,4 +79,3 @@ Avec ce code j'arrive à une population de 105 personnes. Bien que ce soit une c
     }
     }
     ORDER BY ?intAn
-    }
