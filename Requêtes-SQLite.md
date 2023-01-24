@@ -16,7 +16,7 @@ Ceci est la première requête que j'ai faite afin de me familiariser avec la sy
     WHERE date >= 1700-01-01 and date < 1800-01-01
     ORDER BY date
 
-Avec cette requête je souhaitais comprendre mieux comment marchent les requêtes SQLite en utilisant les jointures et en ajoutant des conditions. Ici elle renvoie les mathématiciens nés dans les années 1700 à 1799. C'est cette requête qui se trouve dans le main sous le nom _requete_sql_math_ne_entre_1701_1800.csv_.
+Avec cette requête je souhaitais mieux comprendre comment marchent les requêtes SQLite en utilisant les jointures et en ajoutant des conditions. Ici elle renvoie les mathématiciens nés dans les années 1700 à 1799. C'est cette requête qui se trouve dans le main sous le nom _requete_sql_math_ne_entre_1701_1800.csv_.
 
 ## Les personnes qui ne sont pas nés en France
 
