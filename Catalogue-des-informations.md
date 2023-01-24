@@ -1,4 +1,4 @@
-## Personnes
+## Personne
 
 * Nom et prenom
 * Définition
