@@ -4,14 +4,13 @@
 * Date et lieu de naissance
 * Formation (maitre ou directeur de thèse)
 * Influence
+* Activité
 * Organisation fréquentée
 * Date et lieu de décès
 
 ## Organisation
 * Typologie
-* Date de fondation
 * Siège
-* Langue de travail
 
 ## Lieu
 * Typologie
