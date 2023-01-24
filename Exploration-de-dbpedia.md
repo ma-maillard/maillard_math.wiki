@@ -25,7 +25,7 @@ UNION
 {?sujet dbo:academicDiscipline dbr:Mathematics}
 UNION
 {?sujet dbo:academicDiscipline dbr:Astronomy}
-}
+}  
 }`
 
 Avec ce code je pense avoir réussi à me rapprocher de la liste qui m'interesse. Il me reste encore à affiner afin d'avoir des savant qui sont nés entre le XVIe et le XIXe siècle. 
