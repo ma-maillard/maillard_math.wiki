@@ -23,8 +23,8 @@ UNION
 {?sujet dbo:academicDiscipline dbr:Physics}
 UNION
 {?sujet dbo:academicDiscipline dbr:Mathematics}
-UNION
-{?sujet dbo:academicDiscipline dbr:Astronomy}
+UNION  
+{?sujet dbo:academicDiscipline dbr:Astronomy}  
 }
 }`
 
