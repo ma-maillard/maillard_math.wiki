@@ -1,24 +1,51 @@
 ## Personnes
 
 * Nom et prenom
-* Date et lieu de naissance
-* Formation (maitre ou directeur de thèse)
-* Influence
-* Activité
-* Organisation fréquentée
-* Date et lieu de décès
+* Définition
+* Décès
 
-## Organisation
-* Typologie
-* Siège
+## Naissance
+* Date
 
 ## Lieu
-* Typologie
+* nom
+* Définition
 * Pays
+
+## Type de lieu
+* Nom
+* Définition
+
+## Influence
+* Nom
+* Définition
+
+## Formation
+* Nom
+* Définition
+
+## Occupation
+* Nom
+* Définition
+
+## Organisation
+* Nom
+* Définition
+
+## Poursuit
+* Date de début
+* Date de fin
 
 ## Relation entre les objets
 * Personne est élève de maître
 * Personne est membre d'une organisation
-* Personne a une influence
-* Personne vit dans lieu
+* Personne est influencé par influence
+* Personne est née
 * Organisation appartient à lieu
+* Naissance a lieu dans lieu
+* Formation a lieu dans lieu
+* Type de lieu est un type de lieu
+* Lieu géographique est un type de lieu
+* Personne est membre d'organisation
+* Personne suit formation
+* Personne a une occupation 
