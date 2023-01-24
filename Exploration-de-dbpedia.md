@@ -6,7 +6,7 @@
     ?sujet dbo:occupation dbr:Mathematician
     }
 
-Ceci est la première requête que j'ai effectué afin de me familiariser avec la syntaxe. Dans ce cas, le code cherche tous les sujets qui ont une occupation de mathématicien. Néanmoins, je vois que cette façon de faire comporte des lacunes. Par exemple la page wikipedia anglaise d'Isaac Newton n'a pas d'occupation sur dbpedia et par conséquent ne ressort pas avec cette liste. De plus la liste des mathématiciens en anglais ne semble pas utilisable (encore une fois Newton ne se trouve pas dedans). Par conséquent je vais tenter de créer moi même la base de donnée avant d'utiliser aussi les pages francophones
+Ceci est la première requête que j'ai effectué afin de me familiariser avec la syntaxe. Dans ce cas, le code cherche tous les sujets qui ont une occupation de mathématicien. Néanmoins, je vois que cette façon de faire comporte des lacunes. Par exemple la page wikipedia anglaise d'Isaac Newton n'a pas d'occupation sur dbpedia et par conséquent ne ressort pas avec cette liste. De plus la liste des mathématiciens en anglais ne semble pas utilisable (encore une fois Newton ne se trouve pas dedans). Par conséquent je vais tenter de créer moi même la base de donnée.
 
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbo: <http://dbpedia.org/ontology/>
@@ -28,5 +28,7 @@ Ceci est la première requête que j'ai effectué afin de me familiariser avec l
     }
     }
 
-Avec ce code je pense avoir réussi à me rapprocher d'une liste qui m’intéresse. En effet, il me sort 5676 résultats. Néanmoins cette liste ne me satisfait pas, car mon travail porte sur les savants ayant vécu entre les XVIe et XIXe siècle, par conséquent aussi après la distinction entre mathématique et astronomie.
+Avec ce code je pense avoir réussi à me rapprocher d'une liste qui m’intéresse. En effet, il me sort 5676 résultats. Néanmoins cette liste ne me satisfait pas, car mon travail porte sur les savants ayant vécu entre les XVIe et XIXe siècle, par conséquent aussi après la distinction entre les différentes branches scientifiques. Ne parvenant pas à trouver la liste des mathématiciens sur dbpedia car la page wikipedia est à l'état de projet, je tacherai de construire ma base de donnée.
+
+Pour construire ma base de donnée il faut en premier lieu que je définisse une date à laquelle je cesse de considérer les astronomes ou physiciens comme des mathématiciens. Les différentes disciplines scientifiques prenant forment au cours du XVIIIe siècle, je fixe arbitrairement de 1750 pour laquelle je cesse de faire l'amalgame entre mathématicien et astronome. En effet, tout scientifique né après 1750 ne sera considéré comme mathématicien uniquement s'il est spécifiquement considéré comme mathématicien. Cette facon de faire n'est pas parfaite, mais je pense que dans le cadre de cet exercice ceci convient. En effet, faire cela me permet de mieux m'exercer à l'exploration de dbpedia.
 
