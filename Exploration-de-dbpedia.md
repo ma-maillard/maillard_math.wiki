@@ -61,7 +61,7 @@ Avec ce code j'arrive à une population de 105 personnes. Bien que ce soit une c
     SELECT DISTINCT ?sujet ?intAn
     WHERE {
     {
-    {dbr:List_of_alchemists ?p ?sujet}
+    {dbr:Liste_des_mathematiciens ?p ?sujet}
     UNION
     {?sujet dbo:occupation dbr:Mathematician}
     UNION
