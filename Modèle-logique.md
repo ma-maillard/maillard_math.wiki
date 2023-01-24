@@ -4,11 +4,7 @@
 
 * influence(pk_influence, name, definition, notes)
 
-* is_influenced_by(pk_is_influenced_by, fk_influence, fk_person, notes)
-
 * master(pk_master, name, definition, notes)
-
-* is_studen_of(pk_is_student_of, fk master, fk person, notes)
 
 * birth(pk_birth, date, fk_geographical_place, notes)
 
@@ -23,3 +19,9 @@
 * occupation(pk_occupation, name, definition)
 
 * organisation(pk_organisation, name, definition, fk_geographical_place)
+
+## Relation
+
+* is_studen_of(pk_is_student_of, fk master, fk person, notes)
+
+* is_influenced_by(pk_is_influenced_by, fk_influence, fk_person, notes)
